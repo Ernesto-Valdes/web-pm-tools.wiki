@@ -57,3 +57,19 @@ Example:
   url: ‘/:productID’
 }
 ```
+
+## Folder Structure
+
+## Namespacing Components
+
+## Keep Everything Together
+
+## Separate into Modules
+
+## Use promises
+
+## Maintain Single Responsibility Principle (SRP) in services
+
+## Dry your directives
+
+
