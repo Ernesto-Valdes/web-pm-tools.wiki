@@ -22,3 +22,22 @@ This is a good practice that not only allow better reading but also integration 
 - Easier to read at first sight
 - Essential for automation and filtering
 - Shorten the names and decision time
+
+
+## There can be only ONE component per file
+
+One component per file means that each file represents a module. Example:
+```js
+// users.ctrl.js file
+
+// user controller
+appModule.controller(‘userCtrl’, function ($scope) {
+  ...
+})
+// another controller << BAD
+.controller(‘needyCtrl’ … )
+```
+
+This is a good practice that helps:
+- Make it easy to locate components
+- Keep your files shorter (code principle)
