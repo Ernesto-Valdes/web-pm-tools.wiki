@@ -1,3 +1,11 @@
+## REFERENCES
+
+- [AJS Style Guide](https://github.com/johnpapa/angular-styleguide)
+- [AJS Style Guide](https://github.com/toddmotto/angularjs-styleguide)
+- [AJS Style Guide](https://github.com/mgechev/angularjs-style-guide)
+- [AJS Style Guide](http://google.github.io/styleguide/angularjs-google-style.html)
+
+
 ## Follow Naming Conventions
 
 File system naming. consistency across team and systems, dashes between words, apply to files and folders.
