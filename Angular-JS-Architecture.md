@@ -41,3 +41,19 @@ appModule.controller(‘userCtrl’, function ($scope) {
 This is a good practice that helps:
 - Make it easy to locate components
 - Keep your files shorter (code principle)
+
+
+## Think in States
+UI-Router - Architects best friend. Within the application each view will load controllers and templates... it will help as:
+
+- Break your design in pairs of controls and templates
+- Use dynamic routing
+
+Example:
+```js
+{
+  controller: ‘productCtrl’,
+  templateUrl: ‘product-template.html’,
+  url: ‘/:productID’
+}
+```
